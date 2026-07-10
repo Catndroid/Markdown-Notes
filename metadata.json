@@ -1,0 +1,6 @@
+{
+  "name": "Markdown Notes",
+  "description": "A beautiful local-first Markdown notes application with WebDAV cloud sync, an interactive onboarding guide, and seamless switching between Material You, iOS Liquid Glass, and Xiaomi styles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
